@@ -20,7 +20,7 @@ from agent.evaluate import deterministic_checks, judge_article  # noqa: E402
 from agent.pipeline import ArticlePipeline  # noqa: E402
 
 st.set_page_config(
-    page_title="Wire — research agent",
+    page_title="Research Agent",
     page_icon="◈",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -176,7 +176,7 @@ with st.sidebar:
 
 # ------------------------------------------------------------------------ head
 
-st.markdown('<h1 class="wire-title">Wire</h1>', unsafe_allow_html=True)
+st.markdown('<h1 class="wire-title">Research Agent</h1>', unsafe_allow_html=True)
 st.markdown(
     '<p class="wire-sub">Searches the web · scrapes what it finds · writes from what it read</p>',
     unsafe_allow_html=True,
